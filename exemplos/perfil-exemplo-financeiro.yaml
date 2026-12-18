@@ -1,0 +1,78 @@
+# Perfil FICTÍCIO de exemplo (para testar o validar_kit.py e ver o formato preenchido)
+versao_schema: "1.0"
+atualizado_em: "2026-01-05"
+identificacao:
+  nome_profissional: "Ana Exemplo"
+  cidade_uf: "Belo Horizonte/MG"
+  linkedin_url: "nao_se_aplica"
+  idioma_conversa: "pt-BR"
+momento:
+  situacao: "empregado"
+  motivo_mudanca: "crescer para posição sênior em FP&A"
+  prazo_ideal: "4 meses"
+  horas_semana_busca: "5"
+  processos_em_andamento: []
+area:
+  area_principal: "Finanças"
+  anos_experiencia: "7"
+  senioridade_atual: "pleno"
+alvos:
+  cargos_prioridade:
+    - "Analista de FP&A Sênior"
+    - "Especialista em Controladoria"
+  senioridade_alvo: "sênior"
+  setores_preferidos:
+    - "varejo"
+    - "bens de consumo"
+  setores_evitados: []
+  vagas_referencia: []
+condicoes:
+  modelo_trabalho: "hibrido"
+  max_dias_presenciais: "2"
+  cidades_aceitas:
+    - "Belo Horizonte"
+  aceita_mudanca: "nao"
+  regime:
+    - "CLT"
+  pretensao:
+    clt_bruto_mensal: "11000"
+    pj_mensal: "nao_se_aplica"
+    minimo_aceitavel: "9500"
+  beneficios_indispensaveis:
+    - "plano de saúde"
+  observacoes_pessoais: ""
+experiencias:
+  - empresa: "varejista regional com 40 lojas"
+    cargo: "Analista Financeira Pleno"
+    inicio: "2021-03"
+    fim: "atual"
+    responsabilidade: "orçamento e forecast da operação"
+    conquistas:
+      - "Implantei forecast mensal em Power BI, reduzindo desvio de previsão de 12% para 5%"
+    ferramentas: ["Excel", "Power BI", "SAP"]
+    lideranca: ""
+formacao:
+  - curso: "Ciências Contábeis"
+    instituicao: "Universidade Exemplo"
+    conclusao: "2018"
+certificacoes_registros: ["CRC ativo"]
+idiomas:
+  - idioma: "Português"
+    nivel: "nativo"
+  - idioma: "Inglês"
+    nivel: "intermediário"
+competencias:
+  tecnicas: ["FP&A", "Orçamento", "Forecast", "Power BI"]
+  comportamentais: ["comunicação com diretoria", "organização"]
+  nao_quer_fazer: []
+presenca:
+  conexoes_linkedin_aprox: "600"
+  abordagens_recrutadores_mes: "0"
+  candidaturas_ultimos_3_meses: "12"
+  respostas_ultimos_3_meses: "1"
+  portfolio_links: []
+metricas_baseline:
+  data: "2026-01-05"
+  visualizacoes_perfil_90d: "45"
+  aparicoes_busca_semana: "8"
+pendencias: []

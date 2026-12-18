@@ -1,0 +1,95 @@
+# 02 — Perfil do Cliente (template)
+# O agente preenche este arquivo ao final do diagnóstico (01).
+# Regras:
+#  - Substitua TODO "<PREENCHER>" por um valor real.
+#  - Campo que não se aplica: escreva "nao_se_aplica".
+#  - Nunca invente números: se não souber, deixe a conquista sem número e registre em "pendencias".
+#  - Não coloque CPF, RG, endereço completo, senhas ou dados bancários aqui.
+# Valide com: python3 validar_kit.py 02-perfil-cliente.yaml
+
+versao_schema: "1.0"
+atualizado_em: "<PREENCHER>"          # AAAA-MM-DD
+
+identificacao:
+  nome_profissional: "<PREENCHER>"     # como quer aparecer no CV/LinkedIn
+  cidade_uf: "<PREENCHER>"             # ex.: Recife/PE
+  linkedin_url: "<PREENCHER>"          # ou "nao_se_aplica"
+  idioma_conversa: "pt-BR"
+
+momento:
+  situacao: "<PREENCHER>"              # empregado | em_transicao | desempregado | primeiro_emprego | retorno | freelancer
+  motivo_mudanca: "<PREENCHER>"
+  prazo_ideal: "<PREENCHER>"           # ex.: 3 meses
+  horas_semana_busca: "<PREENCHER>"    # ex.: 5
+  processos_em_andamento: []           # lista de {empresa, cargo, fase}
+
+area:
+  area_principal: "<PREENCHER>"        # ex.: Finanças, Marketing, Saúde, Direito, Operações...
+  anos_experiencia: "<PREENCHER>"
+  senioridade_atual: "<PREENCHER>"
+
+alvos:
+  cargos_prioridade:                   # até 3, em ordem
+    - "<PREENCHER>"
+  senioridade_alvo: "<PREENCHER>"
+  setores_preferidos:
+    - "<PREENCHER>"
+  setores_evitados: []
+  vagas_referencia: []                 # links ou títulos de vagas modelo
+
+condicoes:
+  modelo_trabalho: "<PREENCHER>"       # remoto | hibrido | presencial | qualquer
+  max_dias_presenciais: "<PREENCHER>"  # número ou "nao_se_aplica"
+  cidades_aceitas:
+    - "<PREENCHER>"
+  aceita_mudanca: "<PREENCHER>"        # sim | nao | depende
+  regime:
+    - "<PREENCHER>"                    # CLT | PJ | estagio | temporario
+  pretensao:
+    clt_bruto_mensal: "<PREENCHER>"    # ex.: 9000 ou "nao_se_aplica"
+    pj_mensal: "<PREENCHER>"           # ex.: 12000 ou "nao_se_aplica"
+    minimo_aceitavel: "<PREENCHER>"
+  beneficios_indispensaveis: []
+  observacoes_pessoais: ""             # opcional, só o que o usuário quiser
+
+experiencias:                          # mais recente primeiro
+  - empresa: "<PREENCHER>"             # pode ser genérica: "hospital privado de grande porte"
+    cargo: "<PREENCHER>"
+    inicio: "<PREENCHER>"              # AAAA-MM
+    fim: "<PREENCHER>"                 # AAAA-MM ou "atual"
+    responsabilidade: "<PREENCHER>"
+    conquistas:                        # verbo + o que fez + como + resultado
+      - "<PREENCHER>"
+    ferramentas: []
+    lideranca: ""                      # ex.: "time de 6 pessoas"
+
+formacao:
+  - curso: "<PREENCHER>"
+    instituicao: "<PREENCHER>"
+    conclusao: "<PREENCHER>"           # ano ou "em andamento (previsão AAAA)"
+
+certificacoes_registros: []            # ex.: CRC ativo, CPA-20, PMP, NR-35
+idiomas:
+  - idioma: "Português"
+    nivel: "nativo"
+
+competencias:
+  tecnicas:
+    - "<PREENCHER>"
+  comportamentais:
+    - "<PREENCHER>"
+  nao_quer_fazer: []
+
+presenca:
+  conexoes_linkedin_aprox: "<PREENCHER>"
+  abordagens_recrutadores_mes: "<PREENCHER>"
+  candidaturas_ultimos_3_meses: "<PREENCHER>"
+  respostas_ultimos_3_meses: "<PREENCHER>"
+  portfolio_links: []
+
+metricas_baseline:                     # foto do ponto de partida, para medir evolução
+  data: "<PREENCHER>"
+  visualizacoes_perfil_90d: "<PREENCHER>"
+  aparicoes_busca_semana: "<PREENCHER>"
+
+pendencias: []                         # dados que faltam confirmar

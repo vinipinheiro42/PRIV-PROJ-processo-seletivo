@@ -1,0 +1,73 @@
+{
+  "versao_schema": "1.0",
+  "legenda": {
+    "status": [
+      "planejada",
+      "aplicada",
+      "em_andamento",
+      "finalista",
+      "proposta",
+      "aceita",
+      "recusada_pela_empresa",
+      "desistencia",
+      "sem_resposta"
+    ],
+    "fase": [
+      "nenhuma",
+      "triagem_rh",
+      "teste_ou_case",
+      "entrevista_gestor",
+      "painel",
+      "entrevista_final",
+      "proposta"
+    ],
+    "canal": [
+      "LinkedIn",
+      "Gupy",
+      "Site da empresa",
+      "Indicacao",
+      "Abordagem de recrutador",
+      "Outro"
+    ]
+  },
+  "metricas_semanais": {
+    "semana_inicio": "AAAA-MM-DD",
+    "candidaturas": 0,
+    "abordagens_enviadas": 0,
+    "respostas": 0,
+    "abordagens_recebidas_recrutadores": 0,
+    "entrevistas": 0,
+    "avancos_de_fase": 0,
+    "finalista": 0,
+    "propostas": 0,
+    "visualizacoes_perfil_semana": 0,
+    "aparicoes_busca_semana": 0
+  },
+  "candidaturas": [
+    {
+      "id": "EX-001",
+      "data": "2026-01-05",
+      "empresa": "Empresa Exemplo SA",
+      "cargo": "Analista Financeiro Sênior",
+      "link_vaga": "https://exemplo.com/vaga/123",
+      "canal": "Gupy",
+      "nota_encaixe": 8,
+      "cv_usado": "CV_FPA_v2",
+      "pretensao_informada": "conforme perfil",
+      "contatos": [
+        {
+          "nome": "Nome do Recrutador",
+          "cargo": "Talent Acquisition",
+          "mensagem_enviada": true,
+          "data_mensagem": "2026-01-05",
+          "follow_ups": 0
+        }
+      ],
+      "status": "em_andamento",
+      "fase": "triagem_rh",
+      "proximo_passo": "Follow-up se sem resposta",
+      "data_proximo_passo": "2026-01-12",
+      "observacoes": "Registro de exemplo: apague antes de usar"
+    }
+  ]
+}

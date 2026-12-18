@@ -1,0 +1,2 @@
+id,data,empresa,cargo,link_vaga,canal,nota_encaixe,cv_usado,pretensao_informada,contato_nome,contato_cargo,mensagem_enviada,status,fase,proximo_passo,data_proximo_passo,observacoes
+EX-001,2026-01-05,Empresa Exemplo SA,Analista Financeiro Sênior,https://exemplo.com/vaga/123,Gupy,8,CV_FPA_v2,conforme perfil,Nome do Recrutador,Talent Acquisition,sim,em_andamento,triagem_rh,Follow-up se sem resposta,2026-01-12,Linha de exemplo: apague antes de usar
