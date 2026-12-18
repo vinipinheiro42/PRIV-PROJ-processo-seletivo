@@ -1,6 +1,6 @@
 # Arquitetura de bots para operar o kit
 
-> Como montar um **time de agentes de IA** que trabalha em cima do kit de processo seletivo (`00` a `07`), para qualquer área e cargo. Funciona em Grok Bot, ChatGPT/Claude Projects, Gemini Gems, Cursor e agentes locais, inclusive quando a plataforma só tem uma conversa por vez.
+> Como montar um **time de agentes de IA** que trabalha em cima do kit de processo seletivo (`00` a `07`), para qualquer área e cargo. **Agnóstico de plataforma de agente:** funciona no Grok Bot, no OpenBot, em ChatGPT/Claude Projects, Gemini Gems, Cursor, Hermes e agentes locais, inclusive quando a plataforma só tem uma conversa por vez.
 
 ## 1. Dois modos de uso
 
@@ -72,3 +72,15 @@ O calendário detalhado está em `../playbooks/cadencia-semanal.md`.
 3. Dê a cada bot acesso de leitura aos arquivos do kit citados na tabela da seção 2.
 4. No CEO, escreva: **"Comece pelo diagnóstico."**
 5. Toda entrega que sai do time passa pelo Revisor e depois por você.
+
+### 7.1 Como montar no Grok Bot e no OpenBot
+
+O procedimento é o mesmo nas duas plataformas:
+
+1. Crie a pasta de trabalho com o kit e copie `estado-ESTADO.template.md` como `estado/ESTADO.md`.
+2. **Modo 1 bot:** crie um bot e cole `../00-INSTRUCOES-BOT-CEO-CARREIRA.md` nas instruções. Salve `03` a `06` como skills e deixe `01`, `02`, `07`, `modelos/` e `playbooks/` na pasta de trabalho.
+3. **Modo time:** crie um bot por linha da tabela da seção 2. Em cada um, cole `protocolo-handoff-e-governanca.md` + o arquivo do bot, e salve como skills os arquivos do kit que ele usa (coluna "Usa do kit").
+4. Dê a todos os bots acesso de leitura à pasta de trabalho, incluindo `estado/ESTADO.md`. Só o CEO edita o ESTADO; se a plataforma não permitir escrita em arquivo, peça ao bot para devolver o ESTADO atualizado e salve você.
+5. No CEO, escreva: **"Comece pelo diagnóstico."**
+
+Em outras plataformas (Claude, ChatGPT, Cursor, Gemini, Hermes, agentes locais), use os mesmos arquivos: instruções do projeto ou *system prompt* para o protocolo e o arquivo do bot, e os demais como arquivos de conhecimento ou da pasta do projeto.

@@ -1,6 +1,7 @@
 # Kit Plug-and-Play: Seu Time de Agentes para Processos Seletivos
 
 > Um sistema de instruções, skills e modelos para você montar, em 10 minutos, um "time de IA" que conduz sua busca de emprego de ponta a ponta: diagnóstico, currículo, LinkedIn, busca de vagas, abordagem, estudo e entrevistas.
+> **Agnóstico de plataforma de agente:** funciona no **Grok Bot**, no **OpenBot** e em outros agentes compatíveis com instruções, skills e arquivos (Claude, ChatGPT, Cursor, Gemini, Hermes, agentes locais etc.). Os mesmos arquivos `.md` servem em todos.
 > Funciona para **qualquer área e cargo**: finanças, marketing, direito, saúde, operações, vendas, RH, engenharia, educação, tecnologia, administração, logística e o que mais você fizer.
 
 **O que este kit é:** método + execução assistida por IA, testado numa busca real.
@@ -72,11 +73,20 @@ Você vai usar estes arquivos:
 
 ### Passo 1 — Escolha sua plataforma
 
+O kit não depende de nenhuma plataforma específica. A regra é a mesma em todas: o `00` vira a instrução do agente, os arquivos `03` a `06` entram como skills (ou como arquivos que o agente lê), e o andamento fica registrado em arquivos (`02-perfil-cliente.yaml`, tracker e, no modo time, `estado/ESTADO.md`).
+
 **Grok Bot**
 1. Crie um bot novo (ex.: "CEO de Carreira").
 2. Cole o conteúdo de `00-INSTRUCOES-BOT-CEO-CARREIRA.md` nas instruções do bot.
 3. Salve cada arquivo `03` a `06` como uma skill (nome = nome do arquivo sem número).
 4. Envie `01`, `02` e `07` no primeiro chat e escreva: **"Comece pelo diagnóstico."**
+
+**OpenBot**
+1. Crie um Bot novo (ex.: "CEO de Carreira").
+2. Cole o conteúdo de `00-INSTRUCOES-BOT-CEO-CARREIRA.md` nas instruções do Bot.
+3. Suba os arquivos `03` a `06` como skills do Bot (ou deixe-os na pasta de trabalho do workspace para o Bot ler).
+4. Coloque `01`, `02`, `07` e `modelos/` na pasta de trabalho do workspace e escreva: **"Comece pelo diagnóstico."**
+5. Peça ao Bot para manter o andamento em arquivos (`02-perfil-cliente.yaml` e `tracker-candidaturas.csv`), para você poder levar o mesmo estado para outra plataforma.
 
 **ChatGPT (Projects / GPTs)**
 1. Crie um Projeto ("Minha busca de emprego").
@@ -168,7 +178,7 @@ O ciclo 3 → 7 se repete toda semana. O agente usa o tracker para dizer o que f
 - **Preciso saber programar?** Não. O `validar_kit.py` é opcional; você pode pedir ao agente para conferir o perfil manualmente.
 - **Serve para primeiro emprego / transição de carreira?** Sim. O diagnóstico tem perguntas específicas para quem tem pouca experiência ou está mudando de área.
 - **Serve para vagas em inglês/espanhol?** Sim. O currículo e as mensagens são gerados no idioma da vaga.
-- **Qual IA é melhor?** A que você já usa. O kit é texto puro e funciona em qualquer uma com suporte a instruções e arquivos.
+- **Qual IA é melhor?** A que você já usa. O kit é agnóstico de plataforma: é texto puro e funciona no Grok Bot, no OpenBot e em qualquer agente com suporte a instruções, skills e arquivos.
 
 ---
 
