@@ -16,7 +16,7 @@ Clique em **Code → Download ZIP** (ou clone o repositório) e descompacte. Est
 ```
 kit-processo-seletivo/
 ├── README.md                              # este guia
-├── 00-INSTRUCOES-BOT-CEO-CARREIRA.md      # instruções-mestre do agente
+├── 00-INSTRUCOES-BOT-CEO-CARREIRA.md      # instruções-mestre do agente (modo 1 bot)
 ├── 01-entrevista-diagnostico.md           # roteiro do diagnóstico
 ├── 02-perfil-cliente.template.yaml        # ficha do perfil (template)
 ├── 03-skill-curriculo-adaptado.md         # skill: currículo ATS e adaptação por vaga
@@ -28,10 +28,26 @@ kit-processo-seletivo/
 ├── validar_kit.py                         # valida o perfil preenchido
 ├── exemplos/
 │   └── perfil-exemplo-financeiro.yaml     # perfil FICTÍCIO preenchido
-└── modelos/
-    ├── modelo-cv-ats.md                   # estrutura de CV legível por ATS
-    ├── modelo-respostas-formulario.md     # respostas aprovadas para formulários
-    └── modelo-plano-de-estudo.md          # plano de estudo por vaga
+├── modelos/
+│   ├── modelo-cv-ats.md                   # estrutura de CV legível por ATS
+│   ├── modelo-respostas-formulario.md     # respostas aprovadas para formulários
+│   └── modelo-plano-de-estudo.md          # plano de estudo por vaga
+├── playbooks/
+│   ├── rotina-de-comentarios-e-visibilidade.md  # comentários e posts que trazem visitas
+│   ├── funil-de-recrutadores.md           # encontrar, responder, follow-up, rejeição
+│   ├── checagem-de-confiabilidade-de-vagas.md   # sinais de golpe e checagem rápida
+│   ├── dossie-e-pos-entrevista.md         # dossiê, checklist antes e pós-entrevista
+│   └── cadencia-semanal.md                # rotina diária, semanal e por evento
+└── arquitetura-bots/
+    ├── README.md                          # modo 1 bot vs time de bots, fluxo, governança
+    ├── protocolo-handoff-e-governanca.md  # regras comuns, handoff, estados, aprovação
+    ├── bot-ceo-carreira.md                # coordenador
+    ├── bot-radar-vagas-e-recruiters.md    # vagas, confiabilidade, pessoas, abordagem
+    ├── bot-curriculo-e-candidaturas.md    # CVs, formulários, pacote por vaga
+    ├── bot-linkedin-e-autoridade.md       # perfil, comentários, posts, métricas
+    ├── bot-entrevistas-e-estudo.md        # dossiê, STAR, simulados, debrief
+    ├── bot-revisor-qualidade.md           # revisão com veredito e evidência
+    └── estado-ESTADO.template.md          # arquivo único de estado do time
 ```
 
 Você vai usar estes arquivos:
@@ -51,6 +67,8 @@ Você vai usar estes arquivos:
 | `modelos/modelo-cv-ats.md` | Estrutura pronta de CV legível por ATS. |
 | `modelos/modelo-respostas-formulario.md` | Respostas aprovadas para formulários de candidatura. |
 | `modelos/modelo-plano-de-estudo.md` | Plano de estudo por vaga para preencher. |
+| `playbooks/` | Rotinas e checklists extras: comentários e visibilidade, funil de recrutadores, confiabilidade de vagas, dossiê e pós-entrevista, cadência semanal. |
+| `arquitetura-bots/` | Instruções para operar o kit com um time de bots especialistas (opcional). |
 
 ### Passo 1 — Escolha sua plataforma
 
@@ -151,3 +169,12 @@ O ciclo 3 → 7 se repete toda semana. O agente usa o tracker para dizer o que f
 - **Serve para primeiro emprego / transição de carreira?** Sim. O diagnóstico tem perguntas específicas para quem tem pouca experiência ou está mudando de área.
 - **Serve para vagas em inglês/espanhol?** Sim. O currículo e as mensagens são gerados no idioma da vaga.
 - **Qual IA é melhor?** A que você já usa. O kit é texto puro e funciona em qualquer uma com suporte a instruções e arquivos.
+
+---
+
+## 7. Modo 1 bot ou time de bots
+
+- **Modo 1 bot (padrão):** um único agente com `00-INSTRUCOES-BOT-CEO-CARREIRA.md` e os arquivos `01` a `07`. É o caminho mais simples e está descrito no Passo 1.
+- **Modo time de bots (opcional):** vários agentes especializados (CEO de Carreira, Radar de Vagas e Recrutadores, Currículo e Candidaturas, LinkedIn e Autoridade, Entrevistas e Estudo, Revisor de Qualidade) trabalhando sobre os mesmos arquivos do kit, com um arquivo de estado único e aprovação sua antes de qualquer envio. Veja `arquitetura-bots/README.md`.
+
+Nos dois modos vale a mesma regra: os bots rascunham, **você aprova o texto exato e envia**.

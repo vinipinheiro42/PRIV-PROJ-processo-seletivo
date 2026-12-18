@@ -22,3 +22,7 @@ mensagens/
 vagas/
 estudo/
 *.zip
+
+# Estado preenchido pelo time (pode conter dados pessoais)
+estado/ESTADO.md
+ESTADO.md
